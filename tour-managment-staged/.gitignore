@@ -1,0 +1,12 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Runtime data and local configuration
+.env
+uploads/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
